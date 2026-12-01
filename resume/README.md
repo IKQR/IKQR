@@ -18,7 +18,7 @@ All configuration is read from environment variables, each with a default in
 | Variable             | Default                                    |
 |-----------------------|-------------------------------------------|
 | `RESUME_FULL_NAME`    | `Illia Kusik`                              |
-| `RESUME_TITLE`        | `Software Engineer & Tech Lead`            |
+| `RESUME_TITLE`        | `Software Engineer & Team Lead`            |
 | `RESUME_LOCATION`     | *(empty - omitted from the PDF if unset)*  |
 | `RESUME_EMAIL`        | `kusikillya2001@gmail.com`                 |
 | `RESUME_PHONE`        | *(empty - omitted from the PDF if unset)*  |
