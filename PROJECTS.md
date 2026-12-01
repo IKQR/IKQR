@@ -14,9 +14,9 @@
 
 **Project**: [How Many Slices?](https://coda.io/@are-you-fruits/how-many-slices/tutorial-21) — "Are you fruits?" indie game studio
 
-**Description**: 2D (grid tile-map) top-down coop game about cooking.
+**Description**: 2D top-down co-op cooking game on a grid tile map.
 
-**Responsibilities**: Project/Team Management, DevOps, CI/CD pipeline configuration, Narrative Design.
+**Responsibilities**: Project and team management, DevOps and CI/CD pipelines, narrative design.
 
 **Technologies**: Rust, [FruitsEngine](https://github.com/are-you-fruits-studio/fruits_engine), .NET
 
@@ -24,8 +24,8 @@
 
 **Project**: [True Story Time](https://store.steampowered.com/app/2836730/True_Story_Time/?l=ukrainian) — "Are you fruits?" indie game studio, on Steam
 
-**Description**: Party text video game where you create a "real" story with your friends.
+**Description**: Party text game where friends build a "real" story together.
 
-**Responsibilities**: Write backend in .NET 8, deployment on own Raspberry Pi 4 Linux server.
+**Responsibilities**: Built the .NET 8 backend and self-hosted it on a Raspberry Pi 4 Linux server.
 
 **Technologies**: .NET 8, ASP.NET, Redis, Unity

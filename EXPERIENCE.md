@@ -4,6 +4,8 @@
 
 > August 2024 - present
 
+**Position**: Senior .NET Engineer
+
 **Project**: NDA project
 
 **Description**: A platform that integrates with multiple gaming systems, providing a ready-made solution for user management, data storage, and regulatory policy configuration, including payment integrations, transaction processing for gaming clients, and KYC (customer verification) integrations.
@@ -19,6 +21,8 @@
 ## Whimsy Games
 
 > August 2022 - August 2024
+
+**Position**: Backend Developer → Team Lead
 
 **Project**: [UNDEADS](https://undeads.com) — NDA game
 
@@ -46,6 +50,8 @@
 
 > October 2021 - December 2023
 
+**Position**: Junior → Middle .NET Developer
+
 **Project**: NDA System — card payment
 
 **Description**: Card payment system on P400 terminal.
@@ -68,7 +74,7 @@
 
 **Project**: NDA System — water quality monitoring
 
-**Description**: Innovative project involves a next-gen solution for microbial water quality monitoring and management. The technology combines automated sensors, advanced data analytics, and a user-centric dashboard to enhance the security and reliability of drinking water delivery worldwide.
+**Description**: Microbial water-quality monitoring and management system combining automated sensors, data analytics, and a dashboard to make drinking-water delivery safer and more reliable.
 
 **Responsibilities**: Built the backend data pipeline connecting sensor devices through a message handler over RabbitMQ (AMQP), storing incoming readings in TimescaleDB, and developed the system's UI view panel.
 
@@ -88,6 +94,8 @@
 
 > August 2021 - January 2022
 
+**Position**: Backend Developer & Team Lead
+
 **Project**: Saldis
 
 **Description**: Internal company service for salary distribution based on the rating system.
@@ -102,11 +110,13 @@
 
 > January 2020 - August 2021
 
+**Position**: Trainee .NET Developer
+
 **Project**: Cotton smart home system
 
-**Description**: A smart home security/alarm system, in the vein of Ajax Systems, built around custom hardware devices and a mobile app. The project ultimately didn't pan out and was shut down.
+**Description**: Smart home security/alarm system in the vein of Ajax Systems, built around custom hardware devices and a mobile app (later shut down).
 
-**Responsibilities**: Development and design from scratch of three auxiliary services for processing OTP keys and WebSocket communication, participation in the development of the main system management service, CI/CD using Docker and GitLab, Raspbian system emulation using QEMU, emulation of working with COM ports on a custom board.
+**Responsibilities**: Designed and built three auxiliary services from scratch (OTP-key processing, WebSocket communication) and contributed to the main system-management service; set up CI/CD with Docker and GitLab; emulated Raspbian in QEMU and COM-port communication with a custom board.
 
 **Technologies**: .NET Core 3.1, ASP.NET
 
@@ -114,9 +124,9 @@
 
 **Project**: [Inclusive Hub](https://inclusivehub.com.ua/)
 
-**Description**: The application is a web site, with news posts and dynamic content for various information pages. Charity project that helps people with disabilities adapt.
+**Description**: Charity website helping people with disabilities adapt, with news posts and dynamic information pages.
 
-**Responsibilities**: Development of the server part, the formation of scripts for CI/CD, preliminary testing of the software product for problems or issues.
+**Responsibilities**: Built the backend and CI/CD scripts; tested the product before release.
 
 **Technologies**: .NET Core 3.1, ASP.NET, React, GitLab CI/CD
 
@@ -124,9 +134,9 @@
 
 **Project**: [Website Down Syndrome](https://downsyndrome.org.ua/)
 
-**Description**: A charity project for an organization that deals with the problems of people with down syndrome in the world. The application is a web site, with blog posts and dynamic content of various information pages.
+**Description**: Charity website for an organization supporting people with Down syndrome, with blog posts and dynamic information pages.
 
-**Responsibilities**: Backend development, periodically leading the team of student backend developers, helping mentors distribute tasks between junior specialists, generating scripts for CI/CD, reviewing pull requests, testing of the software product for problems or issues.
+**Responsibilities**: Backend development; periodically led the team of student backend developers and helped mentors distribute tasks; CI/CD scripts, pull-request reviews, and testing before release.
 
 **Technologies**: .NET Core 3.1, ASP.NET, React, GitLab CI/CD
 
@@ -136,10 +146,12 @@
 
 > June 2019 - January 2020
 
+**Position**: Intern
+
 **Project**: 3D photo zone
 
-**Description**: Interactive mobile application in augmented reality.
+**Description**: Interactive augmented-reality mobile app.
 
-**Responsibilities**: Application testing, development of a site for application distribution + application admin panel.
+**Responsibilities**: Tested the app and built its distribution website and admin panel.
 
 **Technologies**: C#, PHP, Python

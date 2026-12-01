@@ -1,130 +1,86 @@
-# Frameworks
-- **ASP.NET**
-- .NET
-  - Framework 4.5-4.8
-  - Core 3.1
+# Backend
+- **C#**
+- **.NET**
   - 5-10
-- Blazor
-- Unity
-- Django
-  - django-ninja
-  - DRF (Django REST Framework)
-- Angular
-- React
-- jQuery
-
-# Technologies
+  - Core 3.1
+  - Framework 4.5-4.8
+- **ASP.NET**
 - EF Core
 - **Orleans**
 - MediatR
 - **gRPC**
-- Avro
-- REST APIs
+- REST
 - GraphQL
-- Pydantic
-- httpx
-- Celery
 - OpenAPI/Swagger
+- Avro
+- SQL
+
+# Other languages & frameworks
+- Python
+  - Django, django-ninja, DRF, Pydantic, Celery
+- Rust
+- JavaScript
+  - React, Angular, jQuery
+- Blazor
+- Unity
 - Sitecore
+- VB.NET
+- PHP
 
 # Architecture & Practices
-- OOP
-- SOLID
-- Clean Architecture
-- Onion Architecture
-- Hexagonal Architecture (Ports & Adapters)
-- Domain-Driven Design
 - Microservices
 - Event-Driven Systems
 - Distributed Systems
 - System Integration
 - API Design
-- Integration Testing
-- Unit Testing
+- Domain-Driven Design
+- Clean / Onion / Hexagonal Architecture
+- SOLID
+- Unit & Integration Testing
 
-# Programming languages
-- **C#**
-- SQL
-- Rust
-- VB.NET
-- JavaScript
-- Python
-- PHP
-
-# Markup languages
-- HTML/CSS
-- Markdown
-- LaTeX
-
-# Clouds
-- AWS
-  - EC2, ECS, EKS, Lambda, SQS, Route 53, API Gateway, CloudWatch, CloudMap, S3, RDS, DynamoDB, DocumentDB
-  - AWS SDK (GameLift SDK)
-- Azure
-  - App Services, Pipelines
-- Edgegap
-- Heroku
-
-# Databases
+# Messaging & Data
+- **Kafka**
+- RabbitMQ
+- Redis
 - **PostgreSQL**
   - TimescaleDB
 - MS SQL Server
 - Elasticsearch
 - Solr
 
-# Infrastructure
-- RabbitMQ
-- **Kafka**
-- Keycloak
-- Redis
-- OPA
-- WAMP
-- Crossbar.io
-- ZVT
-- Docker
+# Cloud & DevOps
+- **Docker**
 - **Kubernetes**
-- Grafana
-- Kibana
-- Prometheus
+- AWS
+  - EC2, ECS, EKS, Lambda, SQS, S3, RDS, DynamoDB, DocumentDB, API Gateway, Route 53, CloudMap, CloudWatch, GameLift
+- Azure
+  - App Services, Pipelines
+- Edgegap
+- Heroku
+- Terraform
+- Ansible
+- CI/CD
+  - GitHub Actions, GitLab CI/CD, Bitbucket Pipelines, Jenkins
+- Monitoring
+  - Grafana, Kibana, Prometheus
+- QEMU
 
-# Tools
-- Git
-  - GitHub
-  - GitHub Actions
-  - GitLab CI/CD
-  - Bitbucket
-  - Bitbucket Pipelines
-- IDE
-  - Rider
-  - Visual Studio (2019-2022)
-  - VS Code
-- CI/CD & IaC
-  - Jenkins
-  - Terraform
-  - Ansible
-- Virtualization
-  - QEMU
-- Others
-  - Postman
-  - DevExpress
-  - Azure Data Studio
+# Security & Protocols
+- Keycloak
+- OPA
+- WAMP (Crossbar.io)
+- ZVT
 
 # Leadership & Process
 - Team Leadership
-- Mentorship
 - Sprint Planning
 - Agile (Scrum, Kanban)
 - Project Management
 
 # AI Tools
 - Claude Code
-- ChatGPT / GPT
-- Gemini
+- MCP (Model Context Protocol)
 - GitHub Copilot
 - Cursor
-- MCP (Model Context Protocol)
-- AI-assisted Development / Prompt Engineering
-
-# Operating systems
-- Windows (+WSL)
-- Ubuntu (Server)
+- ChatGPT
+- Gemini

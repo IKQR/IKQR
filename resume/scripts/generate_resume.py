@@ -498,12 +498,27 @@ def entry_bullets(fields: dict) -> list[str]:
     return items
 
 
+def position_text(text: str) -> str:
+    """Escape a job title. The base-14 Helvetica fallback has no glyph for
+    the arrow used in titles like "Backend Developer → Team Lead", so it
+    becomes "->" there. Arial (Windows) and DejaVu Sans (CI) render it."""
+    if FONT_REGULAR == "Helvetica":
+        text = text.replace("\u2192", "->")
+    return esc(text)
+
+
 def build_experience(styles: dict) -> list:
     companies = parse_grouped_sections(read(REPO_ROOT / "EXPERIENCE.md"))
     flow = section_heading("Experience", styles)
     for company in companies:
+        # An optional **Position** line sits under the company's date line,
+        # so it lands in the first block; show it next to the company name.
+        position = company["blocks"][0].get("Position", "") if company["blocks"] else ""
+        title = esc(company["name"])
+        if position:
+            title += f' <font name="{FONT_REGULAR}" color="{MUTED_COLOR}">· {position_text(position)}</font>'
         flow.append(header_date_row(
-            Paragraph(esc(company["name"]), styles["entry_title"]),
+            Paragraph(title, styles["entry_title"]),
             company["date_range"], styles,
         ))
         flow.append(Spacer(1, 3))
@@ -566,14 +581,11 @@ def build_certificates(styles: dict) -> list:
             issuer["date_range"], styles,
         ))
         flow.append(Spacer(1, 3))
-        cert_lines = []
-        for block in issuer["blocks"]:
-            name = block.get("Certificate", "")
-            skills = block.get("Skills", "")
-            line = name if not skills else f"{name} - {skills}"
-            if line:
-                cert_lines.append(line)
-        flow.append(bullets(cert_lines, styles))
+        # One line per issuer (certificate names only, links kept) keeps the
+        # section short; the per-certificate Skills stay on the GitHub page.
+        names = [block["Certificate"] for block in issuer["blocks"] if block.get("Certificate")]
+        if names:
+            flow.append(bullets([", ".join(names)], styles, "bullet_left"))
         flow.append(Spacer(1, 2))
     return flow
 
