@@ -19,6 +19,7 @@
 - Python
   - Django, django-ninja, DRF, Pydantic, Celery
 - Rust
+  - wgpu, Yew, WebAssembly
 - JavaScript
   - React, Angular, jQuery
 - Blazor
