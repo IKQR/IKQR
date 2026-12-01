@@ -8,7 +8,7 @@
 
 **Description**: A platform that integrates with multiple gaming systems, providing a ready-made solution for user management, data storage, and regulatory policy configuration, including payment integrations, transaction processing for gaming clients, and KYC (customer verification) integrations.
 
-**Responsibilities**: Maintaining and enhancing a microservices architecture of 150+ services built on Clean Architecture and Domain-Driven Design principles with Kafka-driven event-driven communication. Implementing new features, migrating and upgrading services to newer .NET versions, optimizing performance and system stability, integrating with internal and external services, and maintaining unit and integration test coverage across services.
+**Responsibilities**: Maintaining and enhancing a microservices architecture of 150+ services built on Clean Architecture and Domain-Driven Design principles with Kafka-driven event-driven communication. Implementing new features, migrating and upgrading services to newer .NET versions, optimizing performance and system stability, integrating with internal and external services, and maintaining unit and integration test coverage across services. Periodically acting as team lead.
 
 **Contribution**: Eliminated race condition issues in a service handling users' virtual wallets that processes hundreds of transactions per second, improving system reliability; reduced the number of redundant service calls by 20%; improved AI-adoption processes within the team; optimized several individual system components; developed training materials to help the team get familiar with different components of the large system.
 
@@ -78,7 +78,7 @@
 
 **Project**: Additional NDA client projects — payroll platform, global e-commerce platform, e-learning platform
 
-**Description**: Three further client engagements: a legacy German banking-style payroll/HR platform (sole developer, migrated from .NET Framework to .NET Core), a global e-commerce sales platform (.NET Framework, Sitecore), and a semi-gamified e-learning platform for children with mental disabilities, led end-to-end from concept to delivery.
+**Description**: Three further client engagements: a legacy German banking-style payroll/HR platform (sole developer, migrated from .NET Framework to .NET Core), a global e-commerce sales platform (.NET Framework, Sitecore), and a semi-gamified e-learning platform for children with mental disabilities (charity project; led the .NET team end-to-end, from concept to delivery).
 
 **Technologies**: .NET Framework, .NET Core, Sitecore, Solr, EF, Azure, Angular
 
@@ -92,7 +92,7 @@
 
 **Description**: Internal company service for salary distribution based on the rating system.
 
-**Responsibilities**: Design and development of the back end of the application, supervising junior specialists, CI/CD on Heroku app.
+**Responsibilities**: Design and development of the back end of the application, leading the team of junior specialists, CI/CD on Heroku app.
 
 **Technologies**: .NET 5, JS (JQuery)
 

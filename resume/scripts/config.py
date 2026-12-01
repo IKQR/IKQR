@@ -15,7 +15,7 @@ def _env(name: str, default: str) -> str:
 
 
 FULL_NAME = _env("RESUME_FULL_NAME", "Illia Kusik")
-TITLE = _env("RESUME_TITLE", "Software Engineer & Team Lead")
+TITLE = _env("RESUME_TITLE", "Senior Software Engineer")
 LOCATION = _env("RESUME_LOCATION", "")
 EMAIL = _env("RESUME_EMAIL", "kusikillya2001@gmail.com")
 PHONE = _env("RESUME_PHONE", "")
