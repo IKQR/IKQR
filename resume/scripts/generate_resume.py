@@ -45,8 +45,8 @@ MUTED_COLOR = "#555555"
 
 # Base-14 fonts (Helvetica & co.) have no Cyrillic/Unicode glyphs beyond
 # WinAnsi. Fall back to the first Unicode TrueType family found on disk -
-# Arial on Windows (local dev), DejaVu Sans on Linux (CI runners, see
-# .github/workflows/release-cv.yml which installs fonts-dejavu-core) -
+# Arial on Windows (local dev), Liberation Sans or DejaVu Sans on Linux
+# (CI runners, see .github/workflows/release-cv.yml which installs them) -
 # so any non-Latin text added to the profile Markdown later still renders
 # correctly instead of showing missing-glyph boxes; otherwise stick with
 # Helvetica.
@@ -57,6 +57,15 @@ _FONT_CANDIDATES = [
         Path(r"C:\Windows\Fonts\arialbd.ttf"),
         Path(r"C:\Windows\Fonts\ariali.ttf"),
         Path(r"C:\Windows\Fonts\arialbi.ttf"),
+    ),
+    (
+        # Liberation Sans is metric-compatible with Arial/Helvetica, so the
+        # CI build paginates like a local Windows build (DejaVu Sans is
+        # noticeably wider and pushes the last lines onto an extra page).
+        Path("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"),
+        Path("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"),
+        Path("/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf"),
+        Path("/usr/share/fonts/truetype/liberation/LiberationSans-BoldItalic.ttf"),
     ),
     (
         Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"),
@@ -236,7 +245,7 @@ def build_styles() -> dict[str, ParagraphStyle]:
         ),
         "section": ParagraphStyle(
             "section", fontName=FONT_BOLD, fontSize=13.5, leading=16,
-            spaceBefore=15, spaceAfter=4, textColor=colors.HexColor("#1a2b4a"),
+            spaceBefore=11, spaceAfter=4, textColor=colors.HexColor("#1a2b4a"),
             characterSpace=0.4,
         ),
         "body": ParagraphStyle(
@@ -256,17 +265,17 @@ def build_styles() -> dict[str, ParagraphStyle]:
         ),
         "stack": ParagraphStyle(
             "stack", fontName=FONT_ITALIC, fontSize=8.8, leading=12,
-            textColor=colors.HexColor(MUTED_COLOR), spaceBefore=1, spaceAfter=8,
+            textColor=colors.HexColor(MUTED_COLOR), spaceBefore=1, spaceAfter=5,
         ),
         "bullet": ParagraphStyle(
-            "bullet", fontName=FONT_REGULAR, fontSize=9.5, leading=13,
+            "bullet", fontName=FONT_REGULAR, fontSize=9.5, leading=12.6,
             alignment=4,
         ),
         # Left-aligned variant for short label-like lines (Education): with
         # justification, a wrapped line ending in an unbreakable date range
         # gets stretched into wide gaps between words.
         "bullet_left": ParagraphStyle(
-            "bullet_left", fontName=FONT_REGULAR, fontSize=9.5, leading=13,
+            "bullet_left", fontName=FONT_REGULAR, fontSize=9.5, leading=12.6,
             alignment=0,
         ),
         "skill_line": ParagraphStyle(
@@ -299,7 +308,7 @@ def header_date_row(title_para: Paragraph, date_text: str, styles: dict) -> Tabl
 
 def bullets(items: list[str], styles: dict, style: str = "bullet") -> ListFlowable:
     return ListFlowable(
-        [ListItem(Paragraph(inline(item), styles[style]), spaceAfter=2)
+        [ListItem(Paragraph(inline(item), styles[style]), spaceAfter=1.5)
          for item in items],
         bulletType="bullet", start="•", leftIndent=12, bulletFontSize=8,
     )
@@ -606,7 +615,7 @@ def build_resume(output_path: Path) -> None:
     doc = SimpleDocTemplate(
         str(output_path), pagesize=A4,
         leftMargin=1.3 * cm, rightMargin=1.3 * cm,
-        topMargin=1.4 * cm, bottomMargin=1.4 * cm,
+        topMargin=1.4 * cm, bottomMargin=1.2 * cm,
         title=f"{config.FULL_NAME} - Resume",
     )
 
