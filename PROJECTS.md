@@ -16,9 +16,9 @@
 
 **Description**: Open-source ECS 3D game engine in Rust that the studio builds for its own games.
 
-**Responsibilities**: Design and showcase rather than the engine core: the Aphyn design system and editor UI, aphyn.org and docs.aphyn.org; ~20 standalone examples (rendering, custom shaders, physics, audio, UI, ECS, stress tests) and demo games such as Paddle; CI/CD and release pipelines.
+**Responsibilities**: Design and showcase rather than the engine core: the Aphyn design system and editor UI, aphyn.org and docs.aphyn.org; ~20 standalone examples (rendering, custom shaders, physics, audio, UI, ECS, stress tests) and demo games such as Paddle; CI/CD and release pipelines, all built with AI assistance (Claude Code).
 
-**Technologies**: Aphyn, Docusaurus, GitHub Actions
+**Technologies**: Aphyn, Claude Code, Docusaurus, GitHub Actions
 
 ---
 
