@@ -24,7 +24,7 @@
 
 **Description**: PvP-PvE top-down survival shooter set in a zombie apocalypse, released on Steam.
 
-**Responsibilities**: Started as a backend developer in the team, transitioned to self-maintaining the project as the sole backend developer, architecting the backend with Onion Architecture, and was later promoted to team lead. Evaluated technology and infrastructure alternatives and their technical risks, documented the architecture, ran design reviews, and owned backend security, including player authentication.
+**Responsibilities**: Started as a backend developer in the team, transitioned to self-maintaining the project as the sole backend developer, architecting the backend with Onion Architecture, and was later promoted to team lead. Evaluated technology and infrastructure alternatives and their technical risks, documented the architecture, ran design reviews, and implemented player authentication (login/password and Steam).
 
 **Contribution**: Reworked the entire backend architecture from scratch; reduced technology/infrastructure costs by half.
 
@@ -36,7 +36,7 @@
 
 **Description**: Web3 party battle royale game (in the vein of Fall Guys), where players race and dodge obstacles across toy-themed arenas, built around a 10,000-piece NFT character collection.
 
-**Responsibilities**: Sole backend developer. Laid the project's backend architecture from scratch, choosing the technology stack after weighing alternatives and technical risks, then handed the project off to another team for ongoing maintenance.
+**Responsibilities**: Sole backend developer. Laid the project's backend architecture from scratch, choosing the technology stack after weighing alternatives and technical risks, implemented wallet-based player authentication via MetaMask, then handed the project off to another team for ongoing maintenance.
 
 **Technologies**: .NET Core 3.1, PostgreSQL, Kafka, Docker, Edgegap
 
@@ -126,7 +126,7 @@
 
 **Description**: A charity project for an organization that deals with the problems of people with down syndrome in the world. The application is a web site, with blog posts and dynamic content of various information pages.
 
-**Responsibilities**: Backend development, assistance in managing a team of student backend developers, assistance to mentors in distributing tasks between junior specialists, generating scripts for CI/CD, reviewing pull requests, testing of the software product for problems or issues.
+**Responsibilities**: Backend development, periodically leading the team of student backend developers, helping mentors distribute tasks between junior specialists, generating scripts for CI/CD, reviewing pull requests, testing of the software product for problems or issues.
 
 **Technologies**: .NET Core 3.1, ASP.NET, React, GitLab CI/CD
 
