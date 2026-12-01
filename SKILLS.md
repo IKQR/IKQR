@@ -36,6 +36,9 @@
 - Domain-Driven Design
 - Microservices
 - Event-Driven Systems
+- Distributed Systems
+- System Integration
+- API Design
 - Integration Testing
 - Unit Testing
 
