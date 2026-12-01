@@ -18,7 +18,6 @@
 # Other languages & frameworks
 - Python
   - Django, django-ninja, DRF, Pydantic, Celery
-- Rust
 - JavaScript
   - React, Angular, jQuery
 - Blazor

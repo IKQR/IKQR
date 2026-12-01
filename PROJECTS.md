@@ -12,13 +12,13 @@
 
 ---
 
-**Project**: [How Many Slices?](https://coda.io/@are-you-fruits/how-many-slices/tutorial-21) — "Are you fruits?" indie game studio
+**Project**: [Aphyn](https://aphyn.org) — "Are you fruits?" indie game studio
 
-**Description**: 2D top-down co-op cooking game on a grid tile map.
+**Description**: Open-source ECS 3D game engine in Rust that the studio builds for its own games.
 
-**Responsibilities**: Project and team management, DevOps and CI/CD pipelines, narrative design.
+**Responsibilities**: Design and showcase rather than the engine core: the Aphyn design system and editor UI, aphyn.org and docs.aphyn.org; ~20 standalone examples (rendering, custom shaders, physics, audio, UI, ECS, stress tests) and demo games such as Paddle; CI/CD and release pipelines, all built with AI assistance (Claude Code).
 
-**Technologies**: Rust, [FruitsEngine](https://github.com/are-you-fruits-studio/fruits_engine), .NET
+**Technologies**: Aphyn, Claude Code, Docusaurus, GitHub Actions
 
 ---
 
