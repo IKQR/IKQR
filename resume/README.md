@@ -18,7 +18,7 @@ All configuration is read from environment variables, each with a default in
 | Variable             | Default                                    |
 |-----------------------|-------------------------------------------|
 | `RESUME_FULL_NAME`    | `Illia Kusik`                              |
-| `RESUME_TITLE`        | `Software Engineer & Tech Lead`            |
+| `RESUME_TITLE`        | `Software Engineer · Team Lead · Solution Architect` |
 | `RESUME_LOCATION`     | *(empty - omitted from the PDF if unset)*  |
 | `RESUME_EMAIL`        | `kusikillya2001@gmail.com`                 |
 | `RESUME_PHONE`        | *(empty - omitted from the PDF if unset)*  |
@@ -26,8 +26,6 @@ All configuration is read from environment variables, each with a default in
 | `RESUME_LINKEDIN_LABEL` | `illia-kusik`                            |
 | `RESUME_GITHUB_URL`   | `https://github.com/IKQR`                  |
 | `RESUME_GITHUB_LABEL` | `IKQR`                                     |
-| `RESUME_SPOTIFY_URL`  | `https://open.spotify.com/user/31gfjoy4c5moexolsj5veas2drhi` |
-| `RESUME_SPOTIFY_LABEL` | `Spotify`                                 |
 
 The output path is fixed at `output/Kusik_Illia_Resume.pdf` and isn't
 configurable.
@@ -51,9 +49,10 @@ script are needed.
 GitHub release whenever a profile Markdown file or anything under `resume/`
 changes on `main` (or on a manual `workflow_dispatch` run). It:
 
-1. installs `fonts-dejavu-core` as a defensive font fallback, so any
-   non-Latin text added to the profile Markdown later would still render
-   correctly on the Linux runner instead of showing missing-glyph boxes;
+1. installs `fonts-liberation` (metric-compatible with Arial, so the PDF
+   paginates the same as a local Windows build) plus `fonts-dejavu-core` /
+   `fonts-dejavu-extra` as a further fallback, so non-Latin text and symbols
+   like "→" render on the Linux runner instead of showing missing-glyph boxes;
 2. runs `generate_resume.py`, reading `RESUME_PHONE` / `RESUME_LOCATION`
    from the `RESUME_PHONE` / `RESUME_LOCATION` repository secrets (optional -
    the PDF just omits them if the secrets aren't set, same as running

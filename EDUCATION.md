@@ -22,6 +22,6 @@
 
 > September 2019 - June 2023
 
-**Degree**: Software Engineering
+**Degree**: Bachelor's, Software Engineering (not completed)
 
 **Faculty**: Faculty of Informatics and Computer Science

@@ -15,7 +15,7 @@ def _env(name: str, default: str) -> str:
 
 
 FULL_NAME = _env("RESUME_FULL_NAME", "Illia Kusik")
-TITLE = _env("RESUME_TITLE", "Software Engineer & Tech Lead")
+TITLE = _env("RESUME_TITLE", "Software Engineer · Team Lead · Solution Architect")
 LOCATION = _env("RESUME_LOCATION", "")
 EMAIL = _env("RESUME_EMAIL", "kusikillya2001@gmail.com")
 PHONE = _env("RESUME_PHONE", "")
@@ -23,8 +23,3 @@ LINKEDIN_URL = _env("RESUME_LINKEDIN_URL", "https://www.linkedin.com/in/illia-ku
 LINKEDIN_LABEL = _env("RESUME_LINKEDIN_LABEL", "illia-kusik")
 GITHUB_URL = _env("RESUME_GITHUB_URL", "https://github.com/IKQR")
 GITHUB_LABEL = _env("RESUME_GITHUB_LABEL", "IKQR")
-SPOTIFY_URL = _env(
-    "RESUME_SPOTIFY_URL",
-    "https://open.spotify.com/user/31gfjoy4c5moexolsj5veas2drhi",
-)
-SPOTIFY_LABEL = _env("RESUME_SPOTIFY_LABEL", "Spotify")
