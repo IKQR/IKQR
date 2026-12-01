@@ -262,6 +262,13 @@ def build_styles() -> dict[str, ParagraphStyle]:
             "bullet", fontName=FONT_REGULAR, fontSize=9.5, leading=13,
             alignment=4,
         ),
+        # Left-aligned variant for short label-like lines (Education): with
+        # justification, a wrapped line ending in an unbreakable date range
+        # gets stretched into wide gaps between words.
+        "bullet_left": ParagraphStyle(
+            "bullet_left", fontName=FONT_REGULAR, fontSize=9.5, leading=13,
+            alignment=0,
+        ),
         "skill_line": ParagraphStyle(
             "skill_line", fontName=FONT_REGULAR, fontSize=9.4, leading=13,
             spaceAfter=3,
@@ -290,9 +297,9 @@ def header_date_row(title_para: Paragraph, date_text: str, styles: dict) -> Tabl
     return table
 
 
-def bullets(items: list[str], styles: dict) -> ListFlowable:
+def bullets(items: list[str], styles: dict, style: str = "bullet") -> ListFlowable:
     return ListFlowable(
-        [ListItem(Paragraph(inline(item), styles["bullet"]), spaceAfter=2)
+        [ListItem(Paragraph(inline(item), styles[style]), spaceAfter=2)
          for item in items],
         bulletType="bullet", start="•", leftIndent=12, bulletFontSize=8,
     )
@@ -505,7 +512,7 @@ def build_experience(styles: dict) -> list:
                 flow.append(Paragraph(inline(block["Project"]), styles["entry_sub"]))
             flow.append(bullets(entry_bullets(block), styles))
             if block.get("Technologies"):
-                flow.append(Paragraph(f"Stack: {esc(block['Technologies'])}", styles["stack"]))
+                flow.append(Paragraph(f"Stack: {inline(block['Technologies'])}", styles["stack"]))
         flow.append(Spacer(1, 2))
     return flow
 
@@ -518,7 +525,7 @@ def build_projects(styles: dict) -> list:
             flow.append(Paragraph(inline(block["Project"]), styles["entry_title"]))
         flow.append(bullets(entry_bullets(block), styles))
         if block.get("Technologies"):
-            flow.append(Paragraph(f"Stack: {esc(block['Technologies'])}", styles["stack"]))
+            flow.append(Paragraph(f"Stack: {inline(block['Technologies'])}", styles["stack"]))
     return flow
 
 
@@ -541,9 +548,11 @@ def build_education(styles: dict) -> list:
             # priority over the shared institution-level date line.
             dates = block.get("Dates", "")
             if dates and dates != inst["date_range"]:
-                line = f"{line} ({dates})"
+                # Non-breaking spaces keep the date range together, so a long
+                # faculty name can't split it as "(September 2026 / - present)".
+                line = f"{line} ({dates.replace(' ', chr(0xA0))})"
             degree_lines.append(line)
-        flow.append(bullets(degree_lines, styles))
+        flow.append(bullets(degree_lines, styles, "bullet_left"))
         flow.append(Spacer(1, 2))
     return flow
 

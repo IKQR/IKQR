@@ -16,9 +16,9 @@
 
 **Description**: 2D (grid tile-map) top-down coop game about cooking.
 
-**Responsibilities**: Project/Team Management, DevOps, CI|CD pipeline configuration, Narrative Design.
+**Responsibilities**: Project/Team Management, DevOps, CI/CD pipeline configuration, Narrative Design.
 
-**Technologies**: Rust, [FruitsEngine](https://github.com/are-you-fruits-studio/fruits_engine), .NET, SCRUM :)
+**Technologies**: Rust, [FruitsEngine](https://github.com/are-you-fruits-studio/fruits_engine), .NET
 
 ---
 
@@ -26,6 +26,6 @@
 
 **Description**: Party text video game where you create a "real" story with your friends.
 
-**Responsibilities**: Write backend in .Net 8, deployment on own Raspberry Pi 4 linux server.
+**Responsibilities**: Write backend in .NET 8, deployment on own Raspberry Pi 4 Linux server.
 
 **Technologies**: .NET 8, ASP.NET, Redis, Unity

@@ -1,5 +1,5 @@
 # Frameworks
-- **ASP .NET**
+- **ASP.NET**
 - .NET
   - Framework 4.5-4.8
   - Core 3.1
@@ -46,7 +46,7 @@
 - **C#**
 - SQL
 - Rust
-- VB .NET
+- VB.NET
 - JavaScript
 - Python
 - PHP
@@ -61,7 +61,7 @@
   - EC2, ECS, EKS, Lambda, SQS, Route 53, API Gateway, CloudWatch, CloudMap, S3, RDS, DynamoDB, DocumentDB
   - AWS SDK (GameLift SDK)
 - Azure
-  - App Services, Data Studio, Pipelines
+  - App Services, Pipelines
 - Edgegap
 - Heroku
 
@@ -75,12 +75,11 @@
 # Infrastructure
 - RabbitMQ
 - **Kafka**
-- SQS
 - Keycloak
 - Redis
 - OPA
 - WAMP
-- Crossbar.IO
+- Crossbar.io
 - ZVT
 - Docker
 - **Kubernetes**
@@ -89,7 +88,7 @@
 - Prometheus
 
 # Tools
-- GIT
+- Git
   - GitHub
   - GitHub Actions
   - GitLab CI/CD
@@ -108,12 +107,13 @@
 - Others
   - Postman
   - DevExpress
+  - Azure Data Studio
 
 # Leadership & Process
 - Team Leadership
 - Mentorship
 - Sprint Planning
-- Agile (SCRUM, Kanban)
+- Agile (Scrum, Kanban)
 - Project Management
 
 # AI Tools

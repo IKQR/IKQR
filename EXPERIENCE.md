@@ -28,7 +28,7 @@
 
 **Contribution**: Reworked the entire backend architecture from scratch; reduced technology/infrastructure costs by half.
 
-**Technologies**: .NET 6-8, ASP.NET, GraphQL, PostgreSQL, Redis, RabbitMQ, Kubernetes, Docker, AWSSDK (also GameLift sdk), Edgegap, Unity, Blazor
+**Technologies**: .NET 6-8, ASP.NET, GraphQL, PostgreSQL, Redis, RabbitMQ, Kubernetes, Docker, AWS SDK (GameLift), Edgegap, Unity, Blazor
 
 ---
 
@@ -42,7 +42,7 @@
 
 ---
 
-## RemSoft.Dev
+## RemSoft.Dev (part-time)
 
 > October 2021 - December 2023
 
@@ -52,7 +52,7 @@
 
 **Responsibilities**: The backend part of the project is responsible for calling commands on the P400 terminal and acts as an intermediary between the terminal and the external parent.
 
-**Technologies**: .NET 6-7, ASP.NET, WAMP, Crossbar.IO, ZVT
+**Technologies**: .NET 6-7, ASP.NET, WAMP, Crossbar.io, ZVT
 
 ---
 
@@ -62,7 +62,7 @@
 
 **Responsibilities**: Built the .NET Core Web API and test projects using a layered architecture, designed the database and updated existing tables, implemented DTOs, request models and AutoMapper profiles, and built the Angular UI, including client reports generated with DevExpress.
 
-**Technologies**: .NET Core 3.1, EF core, MS SQL, Angular, HTML CSS
+**Technologies**: .NET Core 3.1, EF Core, MS SQL Server, Angular, HTML/CSS
 
 ---
 
@@ -80,7 +80,7 @@
 
 **Description**: Three further client engagements: a legacy German banking-style payroll/HR platform (sole developer, migrated from .NET Framework to .NET Core), a global e-commerce sales platform (.NET Framework, Sitecore), and a semi-gamified e-learning platform for children with mental disabilities (charity project; led the .NET team end-to-end, from concept to delivery).
 
-**Technologies**: .NET Framework, .NET Core, Sitecore, Solr, EF, Azure, Angular
+**Technologies**: .NET Framework, .NET Core, Sitecore, Solr, Entity Framework, Azure, Angular
 
 ---
 
@@ -92,9 +92,9 @@
 
 **Description**: Internal company service for salary distribution based on the rating system.
 
-**Responsibilities**: Design and development of the back end of the application, leading the team of junior specialists, CI/CD on Heroku app.
+**Responsibilities**: Design and development of the backend of the application, leading the team of junior specialists, CI/CD on Heroku app.
 
-**Technologies**: .NET 5, JS (JQuery)
+**Technologies**: .NET 5, JavaScript (jQuery)
 
 ---
 
@@ -106,7 +106,7 @@
 
 **Description**: A smart home security/alarm system, in the vein of Ajax Systems, built around custom hardware devices and a mobile app. The project ultimately didn't pan out and was shut down.
 
-**Responsibilities**: Development and design from scratch of three auxiliary services for processing OTP keys and web socket communication, participation in the development of the main system management service, CI / CD using docker and gitlab, Raspbian system emulation using Qemu, emulation of working with COM ports on a custom board.
+**Responsibilities**: Development and design from scratch of three auxiliary services for processing OTP keys and WebSocket communication, participation in the development of the main system management service, CI/CD using Docker and GitLab, Raspbian system emulation using QEMU, emulation of working with COM ports on a custom board.
 
 **Technologies**: .NET Core 3.1, ASP.NET
 
@@ -116,9 +116,9 @@
 
 **Description**: The application is a web site, with news posts and dynamic content for various information pages. Charity project that helps people with disabilities adapt.
 
-**Responsibilities**: Development of the server part, the formation of scripts for CI / CD, preliminary testing of the software product for problems or issues.
+**Responsibilities**: Development of the server part, the formation of scripts for CI/CD, preliminary testing of the software product for problems or issues.
 
-**Technologies**: .NET Core 3.1, ASP.NET, React, Gitlab CI/CD
+**Technologies**: .NET Core 3.1, ASP.NET, React, GitLab CI/CD
 
 ---
 
@@ -126,15 +126,15 @@
 
 **Description**: A charity project for an organization that deals with the problems of people with down syndrome in the world. The application is a web site, with blog posts and dynamic content of various information pages.
 
-**Responsibilities**: Backend development, assistance in managing a team of student backend developers, assistance to mentors in distributing tasks between junior specialists, generating scripts for CI / CD, reviewing pull requests, testing of the software product for problems or issues.
+**Responsibilities**: Backend development, assistance in managing a team of student backend developers, assistance to mentors in distributing tasks between junior specialists, generating scripts for CI/CD, reviewing pull requests, testing of the software product for problems or issues.
 
-**Technologies**: .NET Core 3.1, ASP.NET, React, Gitlab CI/CD
+**Technologies**: .NET Core 3.1, ASP.NET, React, GitLab CI/CD
 
 ---
 
 ## Brainer Decision
 
-> Jun 2019 - January 2020
+> June 2019 - January 2020
 
 **Project**: 3D photo zone
 
