@@ -66,7 +66,7 @@
 
 **Description**: Legacy healthcare integration service acting as an adapter between American medical devices (e.g. MRI machines) and a medical facility's system — extracting device data, processing it, and loading it into the facility's records.
 
-**Responsibilities**: Built the .NET Core Web API and test projects using a layered architecture, designed the database and updated existing tables, implemented DTOs, request models and AutoMapper profiles, and built the Angular UI, including client reports generated with DevExpress.
+**Responsibilities**: Built the .NET Core Web API and test projects using a layered architecture, designed the database and updated existing tables, and built the Angular UI, including client reports generated with DevExpress.
 
 **Technologies**: .NET Core 3.1, EF Core, MS SQL Server, Angular, HTML/CSS
 
@@ -122,36 +122,10 @@
 
 ---
 
-**Project**: [Inclusive Hub](https://inclusivehub.com.ua/)
+**Project**: [Inclusive Hub](https://inclusivehub.com.ua/) and [Website Down Syndrome](https://downsyndrome.org.ua/) — charity websites
 
-**Description**: Charity website helping people with disabilities adapt, with news posts and dynamic information pages.
+**Description**: Two charity websites with news/blog posts and dynamic information pages: one helping people with disabilities adapt, one for an organization supporting people with Down syndrome.
 
-**Responsibilities**: Built the backend and CI/CD scripts; tested the product before release.
-
-**Technologies**: .NET Core 3.1, ASP.NET, React, GitLab CI/CD
-
----
-
-**Project**: [Website Down Syndrome](https://downsyndrome.org.ua/)
-
-**Description**: Charity website for an organization supporting people with Down syndrome, with blog posts and dynamic information pages.
-
-**Responsibilities**: Backend development; periodically led the team of student backend developers and helped mentors distribute tasks; CI/CD scripts, pull-request reviews, and testing before release.
+**Responsibilities**: Backend development, CI/CD scripts, and testing before release; on Website Down Syndrome, also periodically led the team of student backend developers, helped mentors distribute tasks, and reviewed pull requests.
 
 **Technologies**: .NET Core 3.1, ASP.NET, React, GitLab CI/CD
-
----
-
-## Brainer Decision
-
-> June 2019 - January 2020
-
-**Position**: Intern
-
-**Project**: 3D photo zone
-
-**Description**: Interactive augmented-reality mobile app.
-
-**Responsibilities**: Tested the app and built its distribution website and admin panel.
-
-**Technologies**: C#, PHP, Python
