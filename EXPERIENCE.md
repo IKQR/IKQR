@@ -24,7 +24,7 @@
 
 **Position**: Backend Developer → Team Lead
 
-**Project**: [UNDEADS](https://undeads.com) — NDA game
+**Project**: [UNDEADS](https://undeads.com): NDA game
 
 **Description**: PvP-PvE top-down survival shooter set in a zombie apocalypse, released on Steam.
 
@@ -36,7 +36,7 @@
 
 ---
 
-**Project**: [Meegos](https://meegos.io/) — Meegos Mayhem
+**Project**: [Meegos](https://meegos.io/): Meegos Mayhem
 
 **Description**: Web3 party battle royale game (in the vein of Fall Guys), where players race and dodge obstacles across toy-themed arenas, built around a 10,000-piece NFT character collection.
 
@@ -52,7 +52,7 @@
 
 **Position**: Junior → Middle .NET Developer
 
-**Project**: NDA System — card payment
+**Project**: NDA System: card payment
 
 **Description**: Card payment system on P400 terminal.
 
@@ -64,7 +64,7 @@
 
 **Project**: Healthcare project NDA
 
-**Description**: Legacy healthcare integration service acting as an adapter between American medical devices (e.g. MRI machines) and a medical facility's system — extracting device data, processing it, and loading it into the facility's records.
+**Description**: Legacy healthcare integration service acting as an adapter between American medical devices (e.g. MRI machines) and a medical facility's system: extracting device data, processing it, and loading it into the facility's records.
 
 **Responsibilities**: Built the .NET Core Web API and test projects using a layered architecture, designed the database and updated existing tables, and built the Angular UI, including client reports generated with DevExpress.
 
@@ -72,7 +72,7 @@
 
 ---
 
-**Project**: NDA System — water quality monitoring
+**Project**: NDA System: water quality monitoring
 
 **Description**: Microbial water-quality monitoring and management system combining automated sensors, data analytics, and a dashboard to make drinking-water delivery safer and more reliable.
 
@@ -82,7 +82,7 @@
 
 ---
 
-**Project**: Additional NDA client projects — payroll platform, global e-commerce platform, e-learning platform
+**Project**: Additional NDA client projects: payroll platform, global e-commerce platform, e-learning platform
 
 **Description**: Three further client engagements: a legacy German banking-style payroll/HR platform (sole developer, migrated from .NET Framework to .NET Core), a global e-commerce sales platform (.NET Framework, Sitecore), and a semi-gamified e-learning platform for children with mental disabilities (charity project; led the .NET team end-to-end, from concept to delivery).
 
@@ -122,7 +122,7 @@
 
 ---
 
-**Project**: [Inclusive Hub](https://inclusivehub.com.ua/) and [Website Down Syndrome](https://downsyndrome.org.ua/) — charity websites
+**Project**: [Inclusive Hub](https://inclusivehub.com.ua/) and [Website Down Syndrome](https://downsyndrome.org.ua/): charity websites
 
 **Description**: Two charity websites with news/blog posts and dynamic information pages: one helping people with disabilities adapt, one for an organization supporting people with Down syndrome.
 

@@ -1,10 +1,10 @@
 # Projects
 
-**Project**: [KSU24](https://ksu24.kspu.edu/) — Zoom integration & attendance automation
+**Project**: [KSU24](https://ksu24.kspu.edu/): Zoom integration & attendance automation
 
 **Description**: Digital e-university platform of Kherson State University (academic journals, chats, and other learning-process tooling). Built the module integrating the platform with Zoom for meeting management and automatic student attendance marking based on Zoom meeting data.
 
-**Responsibilities**: Designed and implemented the Zoom integration module using Hexagonal (Ports & Adapters) architecture — a custom Zoom REST API v2 client (Server-to-Server OAuth) and a domain attendance-analysis service that merges Zoom participant session data into student attendance records, exposed via a django-ninja API.
+**Responsibilities**: Designed and implemented the Zoom integration module using Hexagonal (Ports & Adapters) architecture: a custom Zoom REST API v2 client (Server-to-Server OAuth) and a domain attendance-analysis service that merges Zoom participant session data into student attendance records, exposed via a django-ninja API.
 
 **Contribution**: Automated attendance tracking, significantly cutting the time teachers spend on routine attendance processes and giving them clean, ready-to-use statistics.
 
@@ -12,7 +12,7 @@
 
 ---
 
-**Project**: [Aphyn](https://aphyn.org) — "Are you fruits?" indie game studio
+**Project**: [Aphyn](https://aphyn.org) ("Are you fruits?" indie game studio)
 
 **Description**: Open-source ECS 3D game engine in Rust that the studio builds for its own games.
 
@@ -22,7 +22,7 @@
 
 ---
 
-**Project**: [True Story Time](https://store.steampowered.com/app/2836730/True_Story_Time/?l=ukrainian) — "Are you fruits?" indie game studio, on Steam
+**Project**: [True Story Time](https://store.steampowered.com/app/2836730/True_Story_Time/?l=ukrainian) ("Are you fruits?" indie game studio, on Steam)
 
 **Description**: Party text game where friends build a "real" story together.
 
