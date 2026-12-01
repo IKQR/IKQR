@@ -8,7 +8,7 @@
 
 **Description**: A platform that integrates with multiple gaming systems, providing a ready-made solution for user management, data storage, and regulatory policy configuration, including payment integrations, transaction processing for gaming clients, and KYC (customer verification) integrations.
 
-**Responsibilities**: Maintaining and enhancing a microservices architecture of 150+ services built on Clean Architecture and Domain-Driven Design principles with Kafka-driven event-driven communication. Implementing new features, migrating and upgrading services to newer .NET versions, optimizing performance and system stability, integrating with internal and external services, and maintaining unit and integration test coverage across services. Periodically acting as team lead.
+**Responsibilities**: Maintaining and enhancing a microservices architecture of 150+ services built on Clean Architecture and Domain-Driven Design principles with Kafka-driven event-driven communication. Implementing new features, migrating and upgrading services to newer .NET versions, optimizing performance and system stability, integrating with internal and external services, and maintaining unit and integration test coverage across services. Preparing architecture and technical documentation and running design reviews of other developers' solutions. Implementing service authentication and authorization with Keycloak and OPA (roles, policies). Periodically acting as team lead.
 
 **Contribution**: Eliminated race condition issues in a service handling users' virtual wallets that processes hundreds of transactions per second, improving system reliability; reduced the number of redundant service calls by 20%; improved AI-adoption processes within the team; optimized several individual system components; developed training materials to help the team get familiar with different components of the large system.
 
@@ -24,7 +24,7 @@
 
 **Description**: PvP-PvE top-down survival shooter set in a zombie apocalypse, released on Steam.
 
-**Responsibilities**: Started as a backend developer in the team, transitioned to self-maintaining the project as the sole backend developer, architecting the backend with Onion Architecture, and was later promoted to team lead.
+**Responsibilities**: Started as a backend developer in the team, transitioned to self-maintaining the project as the sole backend developer, architecting the backend with Onion Architecture, and was later promoted to team lead. Evaluated technology and infrastructure alternatives and their technical risks, documented the architecture, ran design reviews, and owned backend security, including player authentication.
 
 **Contribution**: Reworked the entire backend architecture from scratch; reduced technology/infrastructure costs by half.
 
@@ -36,7 +36,7 @@
 
 **Description**: Web3 party battle royale game (in the vein of Fall Guys), where players race and dodge obstacles across toy-themed arenas, built around a 10,000-piece NFT character collection.
 
-**Responsibilities**: Sole backend developer. Laid the project's backend architecture from scratch, then handed the project off to another team for ongoing maintenance.
+**Responsibilities**: Sole backend developer. Laid the project's backend architecture from scratch, choosing the technology stack after weighing alternatives and technical risks, then handed the project off to another team for ongoing maintenance.
 
 **Technologies**: .NET Core 3.1, PostgreSQL, Kafka, Docker, Edgegap
 
