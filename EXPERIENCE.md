@@ -42,7 +42,7 @@
 
 ---
 
-## RemSoft.Dev (part-time)
+## RemSoft.Dev
 
 > October 2021 - December 2023
 
