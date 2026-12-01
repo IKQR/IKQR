@@ -10,7 +10,7 @@ Senior .NET Backend Engineer at **Onseo** (periodically acting as team lead), ba
 ### Tech
 
 - **Core:** C# · .NET · ASP.NET · Orleans · gRPC · Kafka · RabbitMQ · PostgreSQL · Redis · Docker · Kubernetes · AWS
-- **Also:** Rust · Python / Django · TypeScript · Unity · Blazor
+- **Also:** Python / Django · TypeScript · Unity · Blazor
 - **Practices:** Clean / Onion / Hexagonal architecture · DDD · event-driven systems
 
 ### More about me

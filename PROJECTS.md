@@ -14,11 +14,11 @@
 
 **Project**: [Aphyn](https://aphyn.org) — "Are you fruits?" indie game studio
 
-**Description**: Open-source ECS 3D game engine in Rust, built by the studio for its own games (wgpu, physics, UI, audio, editor).
+**Description**: Open-source ECS 3D game engine in Rust that the studio builds for its own games.
 
-**Responsibilities**: Project and team management; CI/CD and release pipelines for Windows and Linux; the documentation site docs.aphyn.org (Docusaurus) and the project website aphyn.org (Yew, Rust/WebAssembly, English and Ukrainian); editor UI rework, the showcase example, and a render-backend fix.
+**Responsibilities**: Design and showcase rather than the engine core: the Aphyn design system and editor UI, aphyn.org and docs.aphyn.org; ~20 standalone examples (rendering, custom shaders, physics, audio, UI, ECS, stress tests) and demo games such as Paddle; CI/CD and release pipelines.
 
-**Technologies**: Rust, wgpu, DirectX 12, Vulkan, Yew, WebAssembly, Docusaurus, GitHub Actions
+**Technologies**: Aphyn, Docusaurus, GitHub Actions
 
 ---
 
