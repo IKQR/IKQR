@@ -26,8 +26,6 @@ All configuration is read from environment variables, each with a default in
 | `RESUME_LINKEDIN_LABEL` | `illia-kusik`                            |
 | `RESUME_GITHUB_URL`   | `https://github.com/IKQR`                  |
 | `RESUME_GITHUB_LABEL` | `IKQR`                                     |
-| `RESUME_SPOTIFY_URL`  | `https://open.spotify.com/user/31gfjoy4c5moexolsj5veas2drhi` |
-| `RESUME_SPOTIFY_LABEL` | `Spotify`                                 |
 
 The output path is fixed at `output/Kusik_Illia_Resume.pdf` and isn't
 configurable.
