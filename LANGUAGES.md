@@ -1,4 +1,4 @@
 # Languages
 
-- Ukrainian — Native
-- English — Upper-Intermediate
+- Ukrainian: Native
+- English: Upper-Intermediate
